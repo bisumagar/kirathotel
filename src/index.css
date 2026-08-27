@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap');
+
+/* Tailwind v4: theme tokens live in CSS, not tailwind.config.js.
+   This generates the same utilities the components use: bg-ink, text-gold-1,
+   border-gold-2, font-display, etc. */
+@theme {
+  --color-ink: #07090d;
+  --color-ink-2: #0d1119;
+  --color-gold-1: #f4d488;
+  --color-gold-2: #c9a24b;
+  --color-gold-3: #7a5a1f;
+  --color-cream: #f4f1ea;
+  --color-forest: #1f3327;
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-cream);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(115deg, var(--color-gold-3) 10%, var(--color-gold-1) 45%, var(--color-gold-2) 65%, var(--color-gold-1) 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tracking-wider-2 {
+  letter-spacing: 0.35em;
+}
+
+/* Slow ambient zoom used on hero + section background photography */
+@keyframes kenburns {
+  0%   { transform: scale(1) translate3d(0,0,0); }
+  100% { transform: scale(1.12) translate3d(0,-1%,0); }
+}
+.animate-kenburns {
+  animation: kenburns 14s ease-out forwards;
+}
+
+/* Scroll-down affordance on the hero */
+@keyframes scrollpulse {
+  0%, 100% { transform: translateY(0); opacity: 0.4; }
+  50% { transform: translateY(10px); opacity: 1; }
+}
+.animate-scrollpulse {
+  animation: scrollpulse 2.2s ease-in-out infinite;
+}
+
+/* Tiny star field on the hero sky */
+.star-field {
+  background-image:
+    radial-gradient(1px 1px at 10% 20%, #fff 100%, transparent 0),
+    radial-gradient(1px 1px at 80% 10%, #fff 100%, transparent 0),
+    radial-gradient(1.5px 1.5px at 60% 30%, #fff 100%, transparent 0),
+    radial-gradient(1px 1px at 30% 45%, #fff 100%, transparent 0),
+    radial-gradient(1px 1px at 90% 40%, #fff 100%, transparent 0),
+    radial-gradient(1.5px 1.5px at 45% 15%, #fff 100%, transparent 0),
+    radial-gradient(1px 1px at 20% 60%, #fff 100%, transparent 0);
+  background-repeat: no-repeat;
+  opacity: 0.5;
+}
+
+::selection {
+  background: var(--color-gold-2);
+  color: #07090d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
