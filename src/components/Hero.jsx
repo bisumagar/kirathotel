@@ -4,8 +4,8 @@ import { MonogramIcon } from './Preloader';
 
 
 const SLIDES = [
-  'https://kirant.webxnepal.com/_next/image?url=%2Fimages%2Fhome%2Fhotel-front-view-6.webp&w=1920&q=75',
-  'https://kirant.webxnepal.com/_next/image?url=%2Fimages%2Fhome%2Freception-1.webp&w=1920&q=75',
+  'https://kirant.webxnepal.com/images/home/hotel-front-view-6.webp',
+  'https://kirant.webxnepal.com/images/home/reception-1.webp',
 ];
 
 export default function Hero({ playEntrance }) {

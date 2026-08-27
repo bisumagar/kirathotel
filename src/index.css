@@ -1,5 +1,6 @@
-@import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
 
 /* Tailwind v4: theme tokens live in CSS, not tailwind.config.js.
    This generates the same utilities the components use: bg-ink, text-gold-1,

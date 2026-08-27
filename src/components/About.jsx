@@ -87,7 +87,7 @@ export default function About() {
 
           <div ref={imgRef} className="aspect-[4/3] overflow-hidden">
             <img
-              src="https://kirant.webxnepal.com/_next/image?url=%2Fimages%2Fhome%2Freception-3.webp&w=1920&q=75"
+              src="https://kirant.webxnepal.com/images/home/reception-3.webp"
               alt="Kirant reception"
               className="h-full w-full object-cover"
             />
